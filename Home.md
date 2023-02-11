@@ -1,7 +1,7 @@
-Welcome to the D3-D4-EsercizioCovid wiki!
---------------------# File argomentato del progetto
-EsercizioCovid_07022023.pdf
---------------------# File per gestire i dati esterni
-[Esercizio_Covid_CSV_1.csv]
-[covid19-ita-dati-completi.csv]
+Welcome to the D3-D4-EsercizioCovid wiki!<br>
+--------------------# _File argomentato del progetto_<br>
+EsercizioCovid_07022023.pdf<br>
+--------------------# _File per gestire i dati esterni_<br>
+[Esercizio_Covid_CSV_1.csv]<br>
+[covid19-ita-dati-completi.csv]<br>
 [covid19-ita-dati-import.xlsx]
